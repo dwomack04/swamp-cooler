@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWAMP COOLER | Cooling Equipment for the Human Body</title>
+<meta name="description" content="One wipe that cleans, flash-dries to a powder finish, and kills friction. Built for people who sweat for a living. Talc-free forever. Get first crate access.">
+<meta property="og:title" content="SWAMP COOLER. Cooling Equipment for the Human Body.">
+<meta property="og:description" content="Everything cools down when the swamp dries up. One wipe. Clean, then dry, then protected. Rated for August.">
+<meta property="og:image" content="assets/hero-product.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#16181B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316181B'/%3E%3Crect x='6' y='6' width='52' height='52' rx='8' fill='none' stroke='%233BD6D0' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Courier New,monospace' font-size='26' font-weight='700' text-anchor='middle' fill='%233BD6D0'%3ESC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- TEMPERATURE RIG. The scroll progress bar, disguised as instrumentation. -->
+<aside class="temp-rig" id="tempRig" aria-hidden="true">
+  <div class="temp-read"><span id="tempVal">104</span><span class="temp-unit">&deg;F</span></div>
+  <div class="temp-tube"><div class="temp-mercury" id="tempMercury"></div></div>
+  <div class="temp-tag">SITE TEMP</div>
+</aside>
+
+<nav class="nav" id="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Swamp Cooler, back to top">
+      <svg class="brand-ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><circle cx="12" cy="12" r="2.6"/><path d="M12 1.6a4.6 4.6 0 0 1 2.3 4L12 9.4 9.7 5.6a4.6 4.6 0 0 1 2.3-4Z"/><path d="M12 1.6a4.6 4.6 0 0 1 2.3 4L12 9.4 9.7 5.6a4.6 4.6 0 0 1 2.3-4Z" transform="rotate(90 12 12)"/><path d="M12 1.6a4.6 4.6 0 0 1 2.3 4L12 9.4 9.7 5.6a4.6 4.6 0 0 1 2.3-4Z" transform="rotate(180 12 12)"/><path d="M12 1.6a4.6 4.6 0 0 1 2.3 4L12 9.4 9.7 5.6a4.6 4.6 0 0 1 2.3-4Z" transform="rotate(270 12 12)"/></g></svg>
+      <span class="brand-name">SWAMP<em>COOLER</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="#unit">THE UNIT</a>
+      <a href="#science">SCIENCE</a>
+      <a href="#kit">THE KIT</a>
+    </div>
+    <a class="btn btn-primary btn-nav" href="#manual">GET COOLING</a>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <video autoplay muted loop playsinline preload="metadata" poster="assets/hero-product.webp" data-io tabindex="-1">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <canvas class="shimmer" id="shimmer"></canvas>
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-inner container">
+    <p class="eyebrow">COOLING EQUIPMENT FOR THE HUMAN BODY</p>
+    <h1 class="hero-h1">
+      <span class="line">EVERYTHING COOLS DOWN</span>
+      <span class="line">WHEN <span class="outline">THE SWAMP</span></span>
+      <span class="line"><span class="acc">DRIES UP.</span></span>
+    </h1>
+    <p class="hero-sub">One wipe. Cleans the swamp off, flash-dries to a friction-killing powder finish. Built for people who sweat for a living.</p>
+    <div class="hero-cta-row">
+      <a class="btn btn-primary btn-big" href="#manual">GET COOLING</a>
+      <a class="btn btn-ghost btn-big" href="#science">HOW THE UNIT WORKS</a>
+    </div>
+    <div class="plate hero-plate mono">
+      <span>UNIT SC-01</span><span class="plate-div" aria-hidden="true">//</span><span>POWDER-FINISH CLEANSING WIPES</span><span class="plate-div" aria-hidden="true">//</span><span>RATED FOR: AUGUST</span>
+    </div>
+  </div>
+  <a class="scroll-cue mono" href="#swamp">SCROLL TO COOL <span class="cue-arrow" aria-hidden="true">&darr;</span></a>
+</header>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- ============ STAKES ============ -->
+<section class="stakes section" id="swamp" aria-labelledby="swamp-h">
+  <div class="container">
+    <p class="eyebrow" data-reveal>INCIDENT REPORT</p>
+    <h2 id="swamp-h" data-reveal>THE SWAMP <span class="acc2">IS WINNING.</span></h2>
+    <p class="lede" data-reveal>It is 104 out here and you are the radiator. By 10am your powder is paste. Your wipe cleaned you and left you wet, and wet is exactly how the swamp likes you. Every step is sandpaper. You are a machine running hot with no coolant, and there are six hours left on the clock.</p>
+
+    <figure class="scene-frame" data-reveal>
+      <img class="scene-img" src="assets/scene-jobsite.webp" alt="Two roofers working a shingle roof under hard midday sun, heat shimmer rising off the deck" width="1920" height="815" loading="lazy">
+      <figcaption class="plate scene-plate mono">FIELD CONDITIONS. AIR: 104&deg;F. ROOF: 141&deg;F. HUMIDITY: PERSONAL.</figcaption>
+    </figure>
+
+    <div class="stakes-split">
+      <div class="panel-swamp plate">
+        <h3 class="mono panel-title hot">WITH SWAMP</h3>
+        <ul class="readings mono">
+          <li><span>POWDER</span><span class="bad">PASTE BY 10:00</span></li>
+          <li><span>WIPE RESULT</span><span class="bad">CLEAN BUT WET</span></li>
+          <li><span>STRIDE</span><span class="bad">SANDPAPER</span></li>
+          <li><span>TRUCK SEAT</span><span class="bad">EVIDENCE</span></li>
+          <li><span>MORALE</span><span class="bad">VENTING</span></li>
+        </ul>
+      </div>
+      <div class="panel-dry plate">
+        <h3 class="mono panel-title cold">SWAMP: DRIED</h3>
+        <ul class="readings mono">
+          <li><span>FINISH</span><span class="good">SMOOTH POWDER</span></li>
+          <li><span>MOISTURE</span><span class="good">0%</span></li>
+          <li><span>STRIDE</span><span class="good">SILENT</span></li>
+          <li><span>TRUCK SEAT</span><span class="good">DRY</span></li>
+          <li><span>MORALE</span><span class="good">NOMINAL</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="stakes-kicker" data-reveal>A man who works hard all day should not have to suffer all day. Comfort below the belt is jobsite equipment, not a luxury. Time to install some.</p>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- ============ THE PLAN ============ -->
+<section class="plan section" id="unit" aria-labelledby="unit-h">
+  <div class="container">
+    <p class="eyebrow" data-reveal>OPERATOR MANUAL, PAGE 1 OF 1</p>
+    <h2 id="unit-h" data-reveal>OPERATING <span class="acc">INSTRUCTIONS.</span></h2>
+    <p class="lede" data-reveal>Three steps. No training required. If you can open a bag of chips, you are certified.</p>
+
+    <ol class="steps" data-reveal-group>
+      <li class="step plate">
+        <span class="step-num mono">01</span>
+        <svg class="step-ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M13 19h22M13 24h22M13 29h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".55"/></svg>
+        <h3>WIPE</h3>
+        <p>Tear the sachet. One pass with the 10x12 textured sheet. The swamp comes off. All of it, in one trip.</p>
+      </li>
+      <li class="step plate">
+        <span class="step-num mono">02</span>
+        <svg class="step-ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 26V17M24 26l6 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M15 7c2-2 4-2 6 0s4 2 6 0 4-2 6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".55"/></svg>
+        <h3>DRY</h3>
+        <p>The carrier flashes off in 30 seconds and leaves a smooth cornstarch finish. No towel. No standing around with your hands on your hips.</p>
+      </li>
+      <li class="step plate">
+        <span class="step-num mono">03</span>
+        <svg class="step-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38 26 22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M24 12l12 12 5-5-3-9-9-3z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <h3>GET BACK TO WORK</h3>
+        <p>Friction is dead. Forget the whole area exists until quitting time. That is the point.</p>
+      </li>
+    </ol>
+
+    <div class="spec-strip" role="list" aria-label="Bench specifications" data-reveal-group>
+      <div class="spec-cell plate" role="listitem">
+        <span class="spec-num mono"><span class="count" data-from="0" data-to="10" data-dec="0">10</span><span class="spec-suffix">x12 IN</span></span>
+        <span class="spec-label mono">SHEET. OVERSIZED, TEXTURED.</span>
+      </div>
+      <div class="spec-cell plate" role="listitem">
+        <span class="spec-num mono"><span class="count" data-from="0" data-to="30" data-dec="0">30</span><span class="spec-suffix">SEC</span></span>
+        <span class="spec-label mono">FLASH-DRY RESET.</span>
+      </div>
+      <div class="spec-cell plate" role="listitem">
+        <span class="spec-num mono"><span class="count" data-from="0.9" data-to="0" data-dec="3">0.000</span><span class="spec-suffix">% TALC</span></span>
+        <span class="spec-label mono">FOREVER. READ THE PLATE.</span>
+      </div>
+      <div class="spec-cell plate" role="listitem">
+        <span class="spec-num mono"><span class="count" data-from="0" data-to="100" data-dec="0">100</span><span class="spec-suffix">% TRASH</span></span>
+        <span class="spec-label mono">NEVER FLUSHABLE. ON PURPOSE.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- ============ MODE SELECTOR / VARIANTS ============ -->
+<section class="modes section" id="modes" aria-labelledby="modes-h">
+  <div class="container">
+    <p class="eyebrow" data-reveal>MODE SELECTOR</p>
+    <h2 id="modes-h" data-reveal>ONE UNIT. <span class="acc">THREE COOLANTS.</span></h2>
+    <p class="lede" data-reveal>Same chemistry in every sachet. The mode plate sets the coolant. Choose like your afternoon depends on it.</p>
+
+    <div class="modes-grid">
+      <fieldset class="mode-select">
+        <legend class="sr-only">Select coolant mode</legend>
+
+        <div class="mode-row">
+          <input class="sr-only mode-input" type="radio" id="mode-jose" name="mode" value="jose">
+          <label class="mode-plate plate" for="mode-jose">
+            <span class="led" aria-hidden="true"></span>
+            <span class="mode-no mono">MODE 01</span>
+            <span class="mode-name">NO WAY JOS&Eacute;</span>
+            <span class="mode-tag mono">MAX CHILL // MENTHYL LACTATE</span>
+          </label>
+        </div>
+
+        <div class="mode-row">
+          <input class="sr-only mode-input" type="radio" id="mode-timber" name="mode" value="timber">
+          <label class="mode-plate plate" for="mode-timber">
+            <span class="led" aria-hidden="true"></span>
+            <span class="mode-no mono">MODE 02</span>
+            <span class="mode-name">TIMBER!</span>
+            <span class="mode-tag mono">PINE + CEDAR // FRESH CUT</span>
+          </label>
+        </div>
+
+        <div class="mode-row">
+          <input class="sr-only mode-input" type="radio" id="mode-unleaded" name="mode" value="unleaded">
+          <label class="mode-plate plate" for="mode-unleaded">
+            <span class="led" aria-hidden="true"></span>
+            <span class="mode-no mono">MODE 03</span>
+            <span class="mode-name">UNLEADED</span>
+            <span class="mode-tag mono">FRAGRANCE FREE // NO SCENT</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="mode-display">
+        <div class="vstack" data-reveal>
+          <img class="vimg vimg-jose" src="assets/variant-jose.webp" alt="No Way José sachet, ice blue foil with chili red trim, Max Chill variant" width="1200" height="1490" loading="lazy">
+          <img class="vimg vimg-timber" src="assets/variant-timber.webp" alt="Timber! sachet, forest green foil with kraft brown trim, pine and cedar variant" width="1200" height="1490" loading="lazy">
+          <img class="vimg vimg-unleaded" src="assets/variant-unleaded.webp" alt="Unleaded sachet, charcoal foil with white lettering, fragrance free variant" width="1200" height="1490" loading="lazy">
+        </div>
+
+        <div class="readout-shell plate">
+          <div class="readout mono" id="readout" aria-live="polite">
+            <div class="vpanel vpanel-standby">
+              <p class="ro-line">MODE: STANDBY // AWAITING COOLANT SELECTION</p>
+              <p class="vcopy">Three coolants. One decision. The new guy gets whatever is left.</p>
+            </div>
+            <div class="vpanel vpanel-jose">
+              <p class="ro-line">MODE: MAX CHILL // COOLANT: MENTHYL LACTATE // STATUS: ARCTIC</p>
+              <p class="vcopy">The hero SKU. An arctic blast that starts polite and finishes like a dare. Hand one to the new guy and watch his face. Adi&oacute;s, swamp.</p>
+            </div>
+            <div class="vpanel vpanel-timber">
+              <p class="ro-line">MODE: TIMBER! // COOLANT: PINE + CEDAR // STATUS: FRESH CUT</p>
+              <p class="vcopy">Smells like a fresh cut and a hardware store, not a perfume counter. For people who sniff lumber on purpose and feel no shame.</p>
+            </div>
+            <div class="vpanel vpanel-unleaded">
+              <p class="ro-line">MODE: UNLEADED // COOLANT: NONE DETECTED // STATUS: CLASSIFIED</p>
+              <p class="vcopy">Zero scent. Zero burn. Nobody knows your business, which is the point. Regular grade, premium result.</p>
+            </div>
+          </div>
+        </div>
+        <p class="mode-note mono">SAME UNIT INSIDE EVERY MODE. ONLY THE COOLANT CHANGES.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- ============ SCIENCE ============ -->
+<section class="science section" id="science" aria-labelledby="science-h">
+  <div class="container">
+    <p class="eyebrow" data-reveal>TECHNICAL BULLETIN NO. 7</p>
+    <h2 id="science-h" data-reveal>HOW THE UNIT <span class="acc">WORKS.</span></h2>
+
+    <div class="science-top">
+      <div class="science-copy" data-reveal>
+        <p class="lede">A swamp cooler dries the air. This one dries you. The lotion cleans wet, then the carrier flashes off and leaves a smooth layer of cornstarch and spherical silica with a zinc oxide shield standing guard on top.</p>
+        <p>Clean, then dry, then protected. One pass. That is the whole trick, and it took a lab, a heat wave, and a lot of unhappy test subjects to get right.</p>
+        <div class="callout-row">
+          <span class="chip mono">TALC-FREE FOREVER</span>
+          <span class="chip mono">CORNSTARCH-POWERED</span>
+          <span class="chip mono">FLASH-DRY CARRIER</span>
+        </div>
+      </div>
+      <figure class="video-frame plate" data-reveal>
+        <div class="video-box">
+          <video muted loop playsinline preload="metadata" poster="assets/science-macro.webp" data-io tabindex="-1" aria-hidden="true">
+            <source src="assets/science.mp4" type="video/mp4">
+          </video>
+        </div>
+        <figcaption class="mono video-tag">MACRO FOOTAGE: LOTION TO POWDER, REAL TIME</figcaption>
+      </figure>
+    </div>
+
+    <div class="diagram-scroll" data-reveal>
+      <svg class="diagram" id="flowDiagram" viewBox="0 0 960 300" role="img" aria-label="Diagram of the four phase process: liquid cleans, carrier flashes off, cornstarch and silica remain, zinc oxide shields">
+        <line class="dsep" x1="250" y1="56" x2="250" y2="230"/>
+        <line class="dsep" x1="490" y1="56" x2="490" y2="230"/>
+        <line class="dsep" x1="730" y1="56" x2="730" y2="230"/>
+        <rect class="substrate" x="20" y="238" width="920" height="20" rx="4"/>
+        <text class="dlabel" x="480" y="283" text-anchor="middle">SUBSTRATE: YOU</text>
+
+        <g class="phase phase-1">
+          <text class="dtitle" x="130" y="42" text-anchor="middle">01 LIQUID</text>
+          <text class="dsub" x="130" y="62" text-anchor="middle">CLEANSER LIFTS THE SWAMP</text>
+          <g class="sheetg">
+            <rect class="sheet" x="70" y="112" width="118" height="68" rx="8" transform="rotate(-8 129 146)"/>
+            <path class="sheetline" d="M84 132h84M84 146h84M84 160h56" transform="rotate(-8 129 146)"/>
+          </g>
+          <circle class="drop" cx="94" cy="214" r="5"/>
+          <circle class="drop d2" cx="124" cy="208" r="4"/>
+          <circle class="drop d3" cx="156" cy="215" r="5"/>
+          <ellipse class="film" cx="130" cy="234" rx="78" ry="9"/>
+        </g>
+
+        <g class="phase phase-2">
+          <text class="dtitle" x="370" y="42" text-anchor="middle">02 FLASH-OFF</text>
+          <text class="dsub" x="370" y="62" text-anchor="middle">CARRIER EVAPORATES. 30 SEC.</text>
+          <path class="vapor v1" d="M338 224q7-18 0-36q-7-18 0-36q7-16 0-32"/>
+          <path class="vapor v2" d="M370 226q-7-18 0-36q7-18 0-36q-7-16 0-32"/>
+          <path class="vapor v3" d="M402 224q7-18 0-36q-7-18 0-36q7-16 0-32"/>
+          <ellipse class="film thin" cx="370" cy="236" rx="58" ry="5"/>
+        </g>
+
+        <g class="phase phase-3">
+          <text class="dtitle" x="610" y="42" text-anchor="middle">03 POWDER DOWN</text>
+          <text class="dsub" x="610" y="62" text-anchor="middle">CORNSTARCH + SILICA STAY</text>
+          <circle class="lens" cx="610" cy="160" r="36"/>
+          <line class="lensline" x1="610" y1="196" x2="610" y2="226"/>
+          <circle class="silica big" cx="596" cy="152" r="7"/>
+          <circle class="silica big" cx="622" cy="164" r="7"/>
+          <circle class="silica big" cx="612" cy="145" r="5"/>
+          <text class="dsub" x="610" y="106" text-anchor="middle">SPHERES = MICRO BALL BEARINGS</text>
+          <g class="grains">
+            <circle class="grain" cx="548" cy="232" r="3"/><circle class="grain" cx="560" cy="230" r="3"/><circle class="grain" cx="572" cy="232" r="3"/><circle class="silica" cx="584" cy="230" r="4"/><circle class="grain" cx="596" cy="232" r="3"/><circle class="grain" cx="608" cy="230" r="3"/><circle class="silica" cx="620" cy="232" r="4"/><circle class="grain" cx="632" cy="230" r="3"/><circle class="grain" cx="644" cy="232" r="3"/><circle class="silica" cx="656" cy="230" r="4"/><circle class="grain" cx="668" cy="232" r="3"/>
+          </g>
+        </g>
+
+        <g class="phase phase-4">
+          <text class="dtitle" x="850" y="42" text-anchor="middle">04 SHIELD UP</text>
+          <text class="dsub" x="850" y="62" text-anchor="middle">ZINC OXIDE ON GUARD</text>
+          <path class="badge" d="M850 96l26 10v18q0 18-26 28q-26-10-26-28v-18z"/>
+          <text class="dtitle zn" x="850" y="126" text-anchor="middle">Zn</text>
+          <path class="shieldline" d="M770 232Q850 178 930 232"/>
+          <g class="grains">
+            <circle class="grain" cx="790" cy="232" r="3"/><circle class="grain" cx="802" cy="230" r="3"/><circle class="silica" cx="814" cy="232" r="4"/><circle class="grain" cx="826" cy="230" r="3"/><circle class="grain" cx="838" cy="232" r="3"/><circle class="grain" cx="850" cy="230" r="3"/><circle class="silica" cx="862" cy="232" r="4"/><circle class="grain" cx="874" cy="230" r="3"/><circle class="grain" cx="886" cy="232" r="3"/><circle class="grain" cx="898" cy="230" r="3"/><circle class="silica" cx="910" cy="232" r="4"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <p class="drag-hint mono" aria-hidden="true">DRAG TO READ THE FULL SCHEMATIC &rarr;</p>
+
+    <ol class="phase-list" data-reveal-group>
+      <li><span class="mono ph-no">PHASE 01</span><p>The water-based cleanser lifts the swamp off the substrate. The substrate is you.</p></li>
+      <li><span class="mono ph-no">PHASE 02</span><p>The flash-dry carrier evaporates in about 30 seconds and takes the wet with it.</p></li>
+      <li><span class="mono ph-no">PHASE 03</span><p>Cornstarch and spherical silica settle into a smooth dry film. Ball bearings for your stride.</p></li>
+      <li><span class="mono ph-no">PHASE 04</span><p>Zinc oxide shields the finish. Allantoin calms anything that was already mad at you.</p></li>
+    </ol>
+
+    <div class="gauges" data-reveal-group>
+      <figure class="gauge plate" data-start="88deg" style="--deg:-88deg">
+        <svg viewBox="0 0 200 132" aria-hidden="true">
+          <path class="arc" d="M20 110A80 80 0 0 1 180 110"/>
+          <path class="zone zone-good" d="M20 110A80 80 0 0 1 53 45.3"/>
+          <path class="zone zone-bad" d="M147 45.3A80 80 0 0 1 180 110"/>
+          <g class="ticks">
+            <line x1="30" y1="110" x2="20" y2="110"/><line x1="33.4" y1="88.4" x2="23.9" y2="85.3"/><line x1="43.4" y1="68.8" x2="35.3" y2="63"/><line x1="58.8" y1="53.4" x2="53" y2="45.3"/><line x1="78.4" y1="43.4" x2="75.3" y2="33.9"/><line x1="100" y1="40" x2="100" y2="30"/><line x1="121.6" y1="43.4" x2="124.7" y2="33.9"/><line x1="141.2" y1="53.4" x2="147" y2="45.3"/><line x1="156.6" y1="68.8" x2="164.7" y2="63"/><line x1="166.6" y1="88.4" x2="176.1" y2="85.3"/><line x1="170" y1="110" x2="180" y2="110"/>
+          </g>
+          <polygon class="needle" points="96.5,110 100,42 103.5,110"/>
+          <circle class="hub" cx="100" cy="110" r="7"/>
+        </svg>
+        <figcaption class="mono"><span class="gauge-name">MOISTURE</span><span class="gauge-read"><span class="count" data-from="100" data-to="0" data-dec="0">0</span> %</span></figcaption>
+      </figure>
+      <figure class="gauge plate" data-start="76deg" style="--deg:-88deg">
+        <svg viewBox="0 0 200 132" aria-hidden="true">
+          <path class="arc" d="M20 110A80 80 0 0 1 180 110"/>
+          <path class="zone zone-good" d="M20 110A80 80 0 0 1 53 45.3"/>
+          <path class="zone zone-bad" d="M147 45.3A80 80 0 0 1 180 110"/>
+          <g class="ticks">
+            <line x1="30" y1="110" x2="20" y2="110"/><line x1="33.4" y1="88.4" x2="23.9" y2="85.3"/><line x1="43.4" y1="68.8" x2="35.3" y2="63"/><line x1="58.8" y1="53.4" x2="53" y2="45.3"/><line x1="78.4" y1="43.4" x2="75.3" y2="33.9"/><line x1="100" y1="40" x2="100" y2="30"/><line x1="121.6" y1="43.4" x2="124.7" y2="33.9"/><line x1="141.2" y1="53.4" x2="147" y2="45.3"/><line x1="156.6" y1="68.8" x2="164.7" y2="63"/><line x1="166.6" y1="88.4" x2="176.1" y2="85.3"/><line x1="170" y1="110" x2="180" y2="110"/>
+          </g>
+          <polygon class="needle" points="96.5,110 100,42 103.5,110"/>
+          <circle class="hub" cx="100" cy="110" r="7"/>
+        </svg>
+        <figcaption class="mono"><span class="gauge-name">FRICTION</span><span class="gauge-read"><span class="count" data-from="0.62" data-to="0" data-dec="2">0.00</span> &micro;</span></figcaption>
+      </figure>
+      <figure class="gauge plate" data-start="-88deg" style="--deg:88deg">
+        <svg viewBox="0 0 200 132" aria-hidden="true">
+          <path class="arc" d="M20 110A80 80 0 0 1 180 110"/>
+          <path class="zone zone-max" d="M147 45.3A80 80 0 0 1 180 110"/>
+          <g class="ticks">
+            <line x1="30" y1="110" x2="20" y2="110"/><line x1="33.4" y1="88.4" x2="23.9" y2="85.3"/><line x1="43.4" y1="68.8" x2="35.3" y2="63"/><line x1="58.8" y1="53.4" x2="53" y2="45.3"/><line x1="78.4" y1="43.4" x2="75.3" y2="33.9"/><line x1="100" y1="40" x2="100" y2="30"/><line x1="121.6" y1="43.4" x2="124.7" y2="33.9"/><line x1="141.2" y1="53.4" x2="147" y2="45.3"/><line x1="156.6" y1="68.8" x2="164.7" y2="63"/><line x1="166.6" y1="88.4" x2="176.1" y2="85.3"/><line x1="170" y1="110" x2="180" y2="110"/>
+          </g>
+          <polygon class="needle" points="96.5,110 100,42 103.5,110"/>
+          <circle class="hub" cx="100" cy="110" r="7"/>
+        </svg>
+        <figcaption class="mono"><span class="gauge-name">COOL</span><span class="gauge-read">MAX</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- ============ SHIFT KIT ============ -->
+<section class="kit section" id="kit" aria-labelledby="kit-h">
+  <div class="container kit-grid">
+    <figure class="kit-media" data-reveal>
+      <img class="kit-img" src="assets/kit.webp" alt="The Shift Kit, a steel field case holding the pre-shift lotion bottle and a stack of foil wipe sachets" width="1200" height="1490" loading="lazy">
+    </figure>
+    <div class="kit-copy">
+      <p class="eyebrow" data-reveal>FIELD PACKAGE</p>
+      <h2 id="kit-h" data-reveal>THE SHIFT <span class="acc">KIT.</span></h2>
+      <p class="lede" data-reveal>Prime in the morning. Reset at lunch. The pre-shift dry lotion primes the bearings before you leave the driveway. The wipe is your mid-shift coolant flush. Run both and the swamp never gets a work order.</p>
+      <div class="plate manifest mono" data-reveal>
+        <p class="manifest-title">KIT MANIFEST</p>
+        <ul>
+          <li>1x PRE-SHIFT CREAM-TO-POWDER LOTION</li>
+          <li>15x POWDER-FINISH WIPES, FOIL SACHET</li>
+          <li>1x CASE THAT SURVIVES THE TRUCK BED</li>
+          <li>OPERATING RANGE: DAWN TO DONE</li>
+          <li>MAINTENANCE: NONE</li>
+        </ul>
+      </div>
+      <div class="kit-cta" data-reveal>
+        <a class="btn btn-primary btn-big" href="#manual">GET COOLING</a>
+        <span class="mono cta-note">FIRST CRATES GO TO THE LIST</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- ============ CREW PROOF ============ -->
+<section class="crew section" id="crew" aria-labelledby="crew-h">
+  <div class="container">
+    <p class="eyebrow" data-reveal>FIELD REPORTS</p>
+    <h2 id="crew-h" data-reveal>READINGS FROM <span class="acc">THE CREW.</span></h2>
+    <div class="quotes" data-reveal-group>
+      <blockquote class="quote plate">
+        <p>&ldquo;Tried it at lunch on a 106 day. Walked the rest of the shift like a man with secrets.&rdquo;</p>
+        <footer class="mono">R. DELGADO // FRAMING LEAD // FORT WORTH</footer>
+      </blockquote>
+      <blockquote class="quote plate">
+        <p>&ldquo;It does what the gauge says. Zero moisture. My truck seat thanks me.&rdquo;</p>
+        <footer class="mono">K. OKAFOR // ROOFER // TULSA</footer>
+      </blockquote>
+      <blockquote class="quote plate">
+        <p>&ldquo;The new guy tried Max Chill without asking. He is a believer now.&rdquo;</p>
+        <footer class="mono">J. BARNES // LINEMAN // BATON ROUGE</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- ============ LEAD GENERATOR ============ -->
+<section class="manual section" id="manual" aria-labelledby="manual-h">
+  <div class="container">
+    <div class="manual-panel plate">
+      <p class="eyebrow" data-reveal>REQUISITION FORM</p>
+      <h2 id="manual-h" data-reveal>GET FIRST <span class="acc">CRATE ACCESS.</span></h2>
+      <p class="lede" data-reveal>The first production run goes to the people on this list. Drop your email and two things happen. The free field manual is unlocked right here, right now. And when the line starts moving, you get first crack at the crate.</p>
+
+      <div class="manual-pitch plate" data-reveal>
+        <p class="mono manual-doc">DOC. SC-FM-01 // FREE FIELD MANUAL</p>
+        <p class="manual-title">SURVIVING SUMMER ON THE JOBSITE</p>
+        <p class="manual-sub">Ten minutes of reading, ten degrees of relief. Electrolyte timing, layers that actually wick, powder strategy, the midday reset, chafe triage. No fluff, no affiliate links.</p>
+      </div>
+
+      <div id="formWrap">
+        <form id="manualForm" class="lead-form" action="summer-guide/" method="get" novalidate>
+          <label class="sr-only" for="email">Your email address</label>
+          <input class="mono" type="email" id="email" placeholder="you@thejobsite.com" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">SEND THE MANUAL</button>
+        </form>
+        <p class="form-err mono" id="formErr" hidden>THAT EMAIL DID NOT PASS INSPECTION. CHECK IT AND RESUBMIT.</p>
+        <p class="fine-print mono">NO DRIP CAMPAIGN. WE ARE BUSY. ONE MANUAL NOW, ONE EMAIL WHEN THE CRATES SHIP.</p>
+      </div>
+
+      <div id="formSuccess" class="form-success" hidden>
+        <p class="mono success-line">TRANSMISSION RECEIVED. CRATE ACCESS: LOGGED.</p>
+        <p>The manual is unlocked. Read it on your tailgate, at lunch, where all serious literature is enjoyed.</p>
+        <a class="btn btn-primary btn-big" href="summer-guide/">OPEN THE FIELD MANUAL</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HONESTY STRIP ============ -->
+<section class="honesty" aria-label="Plain truths">
+  <div class="container honesty-row" data-reveal-group>
+    <div class="truth plate">
+      <p class="truth-big mono">NEVER FLUSH A WIPE. OURS LEAST OF ALL. TRASH IT.</p>
+      <p class="truth-sub">Built for the porta-john, not the toilet.</p>
+    </div>
+    <div class="truth plate">
+      <p class="truth-big mono">TALC: 0.000%. FOREVER.</p>
+      <p class="truth-sub">Cornstarch and silica do the work. Talc was never invited.</p>
+    </div>
+    <div class="truth plate">
+      <p class="truth-big mono">BILINGUAL PACK.</p>
+      <p class="truth-sub">The whole crew sweats. Adi&oacute;s, swamp.</p>
+    </div>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- ============ CLOSE ============ -->
+<section class="close section" aria-labelledby="close-h">
+  <div class="container">
+    <h2 id="close-h">RUN COOL <span class="acc">OR RUN OUT.</span></h2>
+    <div class="close-options" data-reveal-group>
+      <p class="close-fail"><span class="mono opt">OPTION 01.</span> Keep caking, keep chafing, keep waddling to the truck like the swamp owns you. It does not negotiate and it does not take August off.</p>
+      <p class="close-win"><span class="mono opt">OPTION 02.</span> Bolt on the coolant system and finish the shift like it is October. Your call, operator.</p>
+    </div>
+    <div class="close-cta" data-reveal>
+      <a class="btn btn-primary btn-big" href="#manual">GET COOLING</a>
+      <p class="mono cta-note">WAITLIST ONLY. FIRST CRATES GO TO THE LIST.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <figure class="footer-gauge" aria-hidden="true">
+        <svg viewBox="0 0 200 132">
+          <path class="arc" d="M20 110A80 80 0 0 1 180 110"/>
+          <g class="ticks">
+            <line x1="30" y1="110" x2="20" y2="110"/><line x1="43.4" y1="68.8" x2="35.3" y2="63"/><line x1="100" y1="40" x2="100" y2="30"/><line x1="156.6" y1="68.8" x2="164.7" y2="63"/><line x1="170" y1="110" x2="180" y2="110"/>
+          </g>
+          <polygon class="needle cooled" points="96.5,110 100,42 103.5,110"/>
+          <circle class="hub" cx="100" cy="110" r="7"/>
+        </svg>
+      </figure>
+      <p class="mono footer-status">71&deg;F. ALL SYSTEMS DRY.</p>
+      <p class="footer-mark">SWAMP<em>COOLER</em></p>
+    </div>
+    <nav class="footer-links mono" aria-label="Footer">
+      <a href="guide/">HOW THIS SITE WAS BUILT</a>
+      <a href="summer-guide/">FIELD MANUAL</a>
+      <a href="#top">BACK TO TOP</a>
+    </nav>
+    <div class="footer-legal mono">
+      <p>A CONCEPT BRAND BY THE SWAMP PRODUCT PROJECT.</p>
+      <p>VARIANT NAMES ARE JOKES. CHAFE IS NOT.</p>
+      <p>&copy; 2026 SWAMP COOLER. UNIT SC-01. RATED FOR: AUGUST.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>

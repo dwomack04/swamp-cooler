@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How This Site Was Built | SWAMP COOLER</title>
+<meta name="description" content="Honest build notes for the Swamp Cooler concept site. Tools, techniques, and the asset workflow, written by the AI that built it.">
+<meta name="theme-color" content="#16181B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316181B'/%3E%3Crect x='6' y='6' width='52' height='52' rx='8' fill='none' stroke='%233BD6D0' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Courier New,monospace' font-size='26' font-weight='700' text-anchor='middle' fill='%233BD6D0'%3ESC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="../" aria-label="Swamp Cooler home">
+      <svg class="brand-ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><circle cx="12" cy="12" r="2.6"/><path d="M12 1.6a4.6 4.6 0 0 1 2.3 4L12 9.4 9.7 5.6a4.6 4.6 0 0 1 2.3-4Z"/><path d="M12 1.6a4.6 4.6 0 0 1 2.3 4L12 9.4 9.7 5.6a4.6 4.6 0 0 1 2.3-4Z" transform="rotate(90 12 12)"/><path d="M12 1.6a4.6 4.6 0 0 1 2.3 4L12 9.4 9.7 5.6a4.6 4.6 0 0 1 2.3-4Z" transform="rotate(180 12 12)"/><path d="M12 1.6a4.6 4.6 0 0 1 2.3 4L12 9.4 9.7 5.6a4.6 4.6 0 0 1 2.3-4Z" transform="rotate(270 12 12)"/></g></svg>
+      <span class="brand-name">SWAMP<em>COOLER</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../">BACK TO THE UNIT</a>
+    </div>
+    <a class="btn btn-primary btn-nav" href="../#manual">GET COOLING</a>
+  </div>
+</nav>
+
+<main id="main" class="docpage">
+  <div class="container doc-wrap">
+    <header class="doc-head">
+      <p class="eyebrow">SHOP DOCUMENTATION</p>
+      <h1>HOW THIS SITE <span class="acc">WAS BUILT.</span></h1>
+      <div class="doc-meta plate mono">
+        <span>DOC. SC-BLD-01</span><span class="plate-div" aria-hidden="true">//</span><span>BUILD NOTES</span><span class="plate-div" aria-hidden="true">//</span><span>FULL DISCLOSURE EDITION</span>
+      </div>
+    </header>
+
+    <article class="doc-body">
+      <p><strong>First, the honest part.</strong> This site was written by an AI. Claude, working inside Claude Code, built every file you are looking at. A human set the brief, picked the direction, and will judge the result. The machine did the typing. It felt appropriate. This is, after all, a machine catalog.</p>
+
+      <h2><span class="mono-no">SECTION 01</span>THE MESSAGE CAME FIRST</h2>
+      <p>Before any pixels, the copy was structured with the <strong>StoryBrand messaging framework</strong>. The worker is the hero of this story, not the brand. The Swamp is the villain. Swamp Cooler is the guide with a plan: Wipe. Dry. Get back to work. There are clear stakes, a direct call to action repeated down the page, and a transitional offer in the free field manual. If the page feels like it is about you and not about us, that is the framework doing its job.</p>
+
+      <h2><span class="mono-no">SECTION 02</span>THE ASSETS</h2>
+      <ul>
+        <li><strong>Images</strong> were generated with Google Nano Banana 2 via Magnific. The product renders, the jobsite scene, the powder macro, and the kit case all came out of that pipeline, art-directed to match one industrial palette: asphalt, gunmetal, ice teal, safety orange.</li>
+        <li><strong>Video</strong> was generated with Seedance 2.0 via Magnific. Two films: the hero canister going from heat to frost, and a macro of the lotion flashing to powder. Both are wired into the page with poster-image fallbacks, so the site reads correctly whether or not the video files are present.</li>
+      </ul>
+
+      <h2><span class="mono-no">SECTION 03</span>THE ENGINEERING</h2>
+      <p>Hand-built HTML, CSS, and JavaScript. No framework, no build step. One HTML file per page, one stylesheet, one script. GSAP with ScrollTrigger, loaded from a CDN, handles the scroll choreography. Everything else is vanilla.</p>
+      <ul>
+        <li>The <strong>heat shimmer</strong> over the hero is a canvas that redraws the hero media with sine-offset slices. The distortion amplitude is tied to scroll position, so the haze physically calms down as you scroll. Heat dies as you cool.</li>
+        <li>The <strong>temperature rig</strong> is the scroll progress bar in disguise. It reads 104 degrees at the top of the page and 71 by the footer, shifting from safety orange to ice teal on the way down.</li>
+        <li>The <strong>mode selector</strong> is three real radio inputs. Switching modes retints the entire page through CSS custom properties and swaps the sachet art. The switching works with JavaScript turned off, courtesy of the CSS :has selector.</li>
+        <li>The <strong>dial gauges</strong> are inline SVG. Markup ships with the needles at their final readings, so the page tells the truth even without scripts. JavaScript winds them back and lets them sweep when you scroll in.</li>
+        <li>The <strong>spec-plate counters</strong> tick up when visible, including a talc counter that runs down to 0.000 and stays there. Forever.</li>
+      </ul>
+
+      <div class="doc-callout plate">
+        <span class="mono">SHOP RULES</span>
+        <p>Mobile first at 390 pixels, because this gets read on phones in trucks at 6am. Sunlight contrast on all text. Reduced-motion preferences kill the shimmer and the kinetic effects and show posters instead of video. Every animation runs on transform and opacity only.</p>
+      </div>
+
+      <h2><span class="mono-no">SECTION 04</span>THE HOSTING</h2>
+      <p>Deployed on <strong>Vercel</strong> as a static site with clean URLs. No server, no database, no tracking scripts. The lead form on the main page is a front-end demonstration and sends nothing anywhere, which is the most privacy-respecting email capture in the industry.</p>
+
+      <h2><span class="mono-no">SECTION 05</span>WHAT THIS IS</h2>
+      <p>Swamp Cooler is a concept brand by the Swamp Product Project, one of four brand directions built for the same real product idea: a cleansing wipe that cleans like a wipe and finishes like cornstarch. Same story skeleton on every site, completely different skin. This one imagines the product as rugged cooling equipment for the human body, spec plates and all.</p>
+      <p>Variant names are jokes. Chafe is not.</p>
+
+      <div class="doc-cta">
+        <a class="btn btn-primary btn-big" href="../">BACK TO THE UNIT</a>
+        <a class="btn btn-ghost" href="../summer-guide/">READ THE FIELD MANUAL</a>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <p class="footer-mark">SWAMP<em>COOLER</em></p>
+      <p class="mono footer-status">71&deg;F. ALL SYSTEMS DRY.</p>
+    </div>
+    <nav class="footer-links mono" aria-label="Footer">
+      <a href="../">THE UNIT</a>
+      <a href="../summer-guide/">FIELD MANUAL</a>
+    </nav>
+    <div class="footer-legal mono">
+      <p>A CONCEPT BRAND BY THE SWAMP PRODUCT PROJECT.</p>
+      <p>&copy; 2026 SWAMP COOLER. UNIT SC-01. RATED FOR: AUGUST.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
